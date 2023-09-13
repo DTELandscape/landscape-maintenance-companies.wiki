@@ -1,7 +1,7 @@
 
 When you live in a Florida community governed by a Homeowners Association (HOA), you benefit from shared amenities and the assurance that your neighborhood maintains a specific aesthetic. HOAs play a crucial role in ensuring your community remains beautiful and well-maintained. However, keeping the landscaping compliant with HOA regulations can sometimes be challenging. In this article, we'll explore common landscaping violations in Florida HOAs and provide tips on how to avoid them.
 
-## Understanding Florida HOA Landscaping Rules 
+# Understanding Florida HOA Landscaping Rules 
 Florida's tropical climate and lush greenery make landscaping a focal point of many HOA communities. While regulations vary between HOAs, common landscaping rules in Florida include:
 
 ## 1. Overgrown vegetation: 
@@ -16,7 +16,7 @@ Some HOAs restrict the types of plants, flowers, or trees you can have in your y
 ## 4. Fencing and hardscape issues: 
 Fences, sidewalks, and driveways should meet certain aesthetic standards. Violations can occur if these elements are poorly maintained or do not comply with HOA guidelines.
 
-#Avoiding Common HOA Landscaping Violations 
+# Avoiding Common HOA Landscaping Violations 
 
 ## 1. Review HOA guidelines: 
 The first step in avoiding violations is thoroughly reading and understanding your HOA's landscaping rules. Familiarize yourself with any plant lists, height restrictions, and maintenance requirements.
